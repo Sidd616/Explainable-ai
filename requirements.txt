@@ -1,0 +1,51 @@
+# Customer Retention Prediction System - Requirements
+# Requires Python 3.9-3.11. These pins predate Python 3.12+ (numpy==1.23.5 and
+# pandas==1.5.3 have no wheels for 3.12/3.13/3.14 and will fail to build), so
+# create the virtualenv with a 3.9-3.11 interpreter.
+
+# Core Data Science Libraries
+numpy==1.23.5
+pandas==1.5.3
+scikit-learn==1.2.2
+
+# XGBoost
+xgboost==1.7.5
+
+# Bayesian Optimization
+# (BayesSearchCV is used from scikit-optimize; the separate
+# bayesian-optimization package is not used anywhere in this project)
+scikit-optimize==0.9.0
+
+# Model Explainability
+shap==0.43.0
+lime==0.2.0.1
+
+# Data Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.14.1
+
+# Model Persistence
+joblib==1.2.0
+
+# Imbalanced Learning
+imbalanced-learn==0.10.1
+
+# Progress Bars
+tqdm==4.65.0
+
+# Jupyter Notebook (for development)
+jupyter==1.0.0
+ipykernel==6.22.0
+ipywidgets==8.0.6
+
+# Utilities
+scipy==1.10.1
+python-dateutil==2.8.2
+
+# Optional: For API deployment
+flask==2.3.2
+gunicorn==20.1.0
+
+# Optional: For monitoring
+mlflow==2.3.1
