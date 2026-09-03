@@ -16,15 +16,15 @@
 #### Option A: Download from GitHub (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/customer-retention-prediction.git
-cd customer-retention-prediction
+git clone https://github.com/Sidd616/Explainable-ai.git
+cd Explainable-ai
 ```
 
 #### Option B: Manual Setup
 1. Create project directory:
 ```bash
-mkdir customer-retention-prediction
-cd customer-retention-prediction
+mkdir Explainable-ai
+cd Explainable-ai
 ```
 
 2. Create directory structure:
